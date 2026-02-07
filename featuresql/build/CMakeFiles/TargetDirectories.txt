@@ -1,0 +1,4 @@
+/home/huoty/work/F6/F2L_sdk_frame/facetest/src/featuresql/build/CMakeFiles/rebuild_cache.dir
+/home/huoty/work/F6/F2L_sdk_frame/facetest/src/featuresql/build/CMakeFiles/edit_cache.dir
+/home/huoty/work/F6/F2L_sdk_frame/facetest/src/featuresql/build/CMakeFiles/featuresql.dir
+/home/huoty/work/F6/F2L_sdk_frame/facetest/src/featuresql/build/CMakeFiles/featuresql_autogen.dir

@@ -1,0 +1,1195 @@
+{
+  "version": "1.0",
+  "profile": {
+    "industryId": "5",
+    "sceneId": "31",
+    "categoryId": "90",
+    "productId": "ejia6C5YYj"
+  },
+  "properties": [],
+  "events": [
+    {
+      "identifier": "accessEventRecord",
+      "name": "门禁识别记录",
+      "functionType": "u",
+      "eventType": "info",
+      "desc": "人员类型、设备id、记录时间、体温、用户id、卡号、图片、事件类型",
+      "outputData": [
+        {
+          "identifier": "personType",
+          "name": "人员类型卡开门不传",
+          "dataType": {
+            "type": "int32",
+            "specs": {
+              "min": "0",
+              "max": "20",
+              "unit": "",
+              "step": ""
+            }
+          }
+        },
+        {
+          "identifier": "deviceId",
+          "name": "设备id",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 255
+            }
+          }
+        },
+        {
+          "identifier": "checkTime",
+          "name": "记录时间",
+          "dataType": {
+            "type": "date",
+            "specs": {}
+          }
+        },
+        {
+          "identifier": "temperature",
+          "name": "体温设备不支持不传",
+          "dataType": {
+            "type": "float",
+            "specs": {
+              "min": "0",
+              "max": "50",
+              "unit": "摄氏度 / °C",
+              "step": "0.1"
+            }
+          }
+        },
+        {
+          "identifier": "userId",
+          "name": "用户id卡开门不传电话为号码",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 255
+            }
+          }
+        },
+        {
+          "identifier": "cardNo",
+          "name": "卡号-如果刷卡则上报卡号",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 255
+            }
+          }
+        },
+        {
+          "identifier": "icaptureImage",
+          "name": "抓拍图片onenet文件名卡开门没抓拍不传",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 255
+            }
+          }
+        },
+        {
+          "identifier": "code",
+          "name": "回传事件类型1人脸2卡3密码4电话5对讲6sim",
+          "dataType": {
+            "type": "int32",
+            "specs": {
+              "min": "0",
+              "max": "20",
+              "unit": "",
+              "step": ""
+            }
+          }
+        },
+        {
+          "identifier": "productId",
+          "name": "onenet产品id",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 255
+            }
+          }
+        },
+        {
+          "identifier": "openStatus",
+          "name": "开门成功失败标识",
+          "dataType": {
+            "type": "bool",
+            "specs": {
+              "true": "成功",
+              "false": "失败"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "authorizedCall",
+      "name": "通话授权上报",
+      "functionType": "u",
+      "eventType": "info",
+      "desc": "",
+      "outputData": [
+        {
+          "identifier": "deviceId",
+          "name": "设备id",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 255
+            }
+          }
+        },
+        {
+          "identifier": "buildingNum",
+          "name": "楼栋单元号",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 255
+            }
+          }
+        },
+        {
+          "identifier": "placeId",
+          "name": "小区id",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 255
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "callRecord",
+      "name": "通话记录",
+      "functionType": "u",
+      "eventType": "info",
+      "desc": "",
+      "outputData": [
+        {
+          "identifier": "phone",
+          "name": "电话号码",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 20
+            }
+          }
+        },
+        {
+          "identifier": "startTime",
+          "name": "通话开始",
+          "dataType": {
+            "type": "date",
+            "specs": {}
+          }
+        },
+        {
+          "identifier": "endTime",
+          "name": "通话结束",
+          "dataType": {
+            "type": "date",
+            "specs": {}
+          }
+        },
+        {
+          "identifier": "code",
+          "name": "通话0未接通1接通",
+          "dataType": {
+            "type": "int32",
+            "specs": {
+              "min": "0",
+              "max": "1",
+              "unit": "",
+              "step": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "deviceAlarmEventList",
+      "name": "设备告警事件列表",
+      "functionType": "u",
+      "eventType": "info",
+      "desc": "设备id、告警类型、告警时间、详情",
+      "outputData": [
+        {
+          "identifier": "deviceId",
+          "name": "设备id",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 255
+            }
+          }
+        },
+        {
+          "identifier": "alarmType",
+          "name": "告警类型",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 255
+            }
+          }
+        },
+        {
+          "identifier": "alarmTime",
+          "name": "告警时间",
+          "dataType": {
+            "type": "date",
+            "specs": {}
+          }
+        },
+        {
+          "identifier": "details",
+          "name": "详情",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 255
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "services": [
+    {
+      "identifier": "addPlace",
+      "name": "部分设备展示小区添加更新",
+      "functionType": "u",
+      "desc": "",
+      "callType": "sync",
+      "input": [
+        {
+          "identifier": "placeId",
+          "name": "小区id",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 255
+            }
+          }
+        },
+        {
+          "identifier": "placeName",
+          "name": "小区名称",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 255
+            }
+          }
+        }
+      ],
+      "output": [
+        {
+          "identifier": "result",
+          "name": "成功失败",
+          "dataType": {
+            "type": "bool",
+            "specs": {
+              "true": "成功",
+              "false": "失败"
+            }
+          }
+        },
+        {
+          "identifier": "msg",
+          "name": "结果描述",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 255
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "delDevice",
+      "name": "删除设备并清空设备信息修改命令描述20201222刘祥",
+      "functionType": "u",
+      "desc": "",
+      "callType": "sync",
+      "input": [
+        {
+          "identifier": "command",
+          "name": "清除数据命令cleanData",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 255
+            }
+          }
+        }
+      ],
+      "output": [
+        {
+          "identifier": "result",
+          "name": "成功失败",
+          "dataType": {
+            "type": "bool",
+            "specs": {
+              "true": "成功",
+              "false": "失败"
+            }
+          }
+        },
+        {
+          "identifier": "msg",
+          "name": "返回描述",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 255
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "delICCard",
+      "name": "删除ic卡服务修改为单卡20201222刘祥",
+      "functionType": "u",
+      "desc": "",
+      "callType": "sync",
+      "input": [
+        {
+          "identifier": "cardNo",
+          "name": "删除卡号",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 255
+            }
+          }
+        }
+      ],
+      "output": [
+        {
+          "identifier": "result",
+          "name": "结果",
+          "dataType": {
+            "type": "bool",
+            "specs": {
+              "true": "成功",
+              "false": "失败"
+            }
+          }
+        },
+        {
+          "identifier": "msg",
+          "name": "结果描述",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 255
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "delPersonService",
+      "name": "删除人员修改为单人20201222刘祥",
+      "functionType": "u",
+      "desc": "删除人员",
+      "callType": "sync",
+      "input": [
+        {
+          "identifier": "personId",
+          "name": "人员id",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 255
+            }
+          }
+        }
+      ],
+      "output": [
+        {
+          "identifier": "result",
+          "name": "删除结果",
+          "dataType": {
+            "type": "bool",
+            "specs": {
+              "true": "成功",
+              "false": "失败"
+            }
+          }
+        },
+        {
+          "identifier": "msg",
+          "name": "删除结果描述",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 255
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "delSimCard",
+      "name": "删除sim卡",
+      "functionType": "u",
+      "desc": "",
+      "callType": "sync",
+      "input": [
+        {
+          "identifier": "simCardNo",
+          "name": "删除sim卡号",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 255
+            }
+          }
+        }
+      ],
+      "output": [
+        {
+          "identifier": "result",
+          "name": "结果",
+          "dataType": {
+            "type": "bool",
+            "specs": {
+              "true": "成功",
+              "false": "失败"
+            }
+          }
+        },
+        {
+          "identifier": "msg",
+          "name": "结果描述",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 255
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "deletePassWord",
+      "name": "删除密码",
+      "functionType": "u",
+      "desc": "",
+      "callType": "sync",
+      "input": [
+        {
+          "identifier": "personId",
+          "name": "删除密码id",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 255
+            }
+          }
+        }
+      ],
+      "output": [
+        {
+          "identifier": "result",
+          "name": "操作结果",
+          "dataType": {
+            "type": "bool",
+            "specs": {
+              "true": "成功",
+              "false": "失败"
+            }
+          }
+        },
+        {
+          "identifier": "msg",
+          "name": "结果描述",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 255
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "issueCall",
+      "name": "通话授权下发",
+      "functionType": "u",
+      "desc": "",
+      "callType": "sync",
+      "input": [
+        {
+          "identifier": "code",
+          "name": "获取授权标识0授权失败1成功",
+          "dataType": {
+            "type": "int32",
+            "specs": {
+              "min": "0",
+              "max": "1",
+              "unit": "",
+              "step": ""
+            }
+          }
+        },
+        {
+          "identifier": "phone",
+          "name": "电话号码",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 20
+            }
+          }
+        },
+        {
+          "identifier": "msg",
+          "name": "授权描述",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 255
+            }
+          }
+        }
+      ],
+      "output": [
+        {
+          "identifier": "result",
+          "name": "返回",
+          "dataType": {
+            "type": "bool",
+            "specs": {
+              "true": "成功",
+              "false": "失败"
+            }
+          }
+        },
+        {
+          "identifier": "msg",
+          "name": "描述",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 255
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "openDoHong",
+      "name": "德宏设备总开关",
+      "functionType": "u",
+      "desc": "",
+      "callType": "sync",
+      "input": [
+        {
+          "identifier": "command",
+          "name": "开启访客业主都需检测openCheck",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 255
+            }
+          }
+        },
+        {
+          "identifier": "openStatus",
+          "name": "状态1开0关",
+          "dataType": {
+            "type": "int32",
+            "specs": {
+              "min": "0",
+              "max": "10",
+              "unit": "",
+              "step": ""
+            }
+          }
+        }
+      ],
+      "output": [
+        {
+          "identifier": "result",
+          "name": "结果",
+          "dataType": {
+            "type": "bool",
+            "specs": {
+              "true": "成功",
+              "false": "失败"
+            }
+          }
+        },
+        {
+          "identifier": "msg",
+          "name": "信息",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 255
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "queryUserExist",
+      "name": "查询用户是否存在",
+      "functionType": "u",
+      "desc": "",
+      "callType": "sync",
+      "input": [
+        {
+          "identifier": "personId",
+          "name": "用户id",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 255
+            }
+          }
+        }
+      ],
+      "output": [
+        {
+          "identifier": "msg",
+          "name": "结果描述存在返回用户id",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 255
+            }
+          }
+        },
+        {
+          "identifier": "result",
+          "name": "查询结果",
+          "dataType": {
+            "type": "bool",
+            "specs": {
+              "true": "存在",
+              "false": "不存在"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "rebootDevice",
+      "name": "远程重启设备20201222刘祥加入命令描述",
+      "functionType": "u",
+      "desc": "",
+      "callType": "sync",
+      "input": [
+        {
+          "identifier": "command",
+          "name": "重启命令restart",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 255
+            }
+          }
+        }
+      ],
+      "output": [
+        {
+          "identifier": "result",
+          "name": "重启结果",
+          "dataType": {
+            "type": "bool",
+            "specs": {
+              "true": "重启成功",
+              "false": "重启失败"
+            }
+          }
+        },
+        {
+          "identifier": "msg",
+          "name": "结果描述",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 255
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "remoteOpen",
+      "name": "远程开门20201222刘祥加入命令描述",
+      "functionType": "u",
+      "desc": "",
+      "callType": "sync",
+      "input": [
+        {
+          "identifier": "command",
+          "name": "开门命令remoteOpen",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 255
+            }
+          }
+        }
+      ],
+      "output": [
+        {
+          "identifier": "result",
+          "name": "开门结果",
+          "dataType": {
+            "type": "bool",
+            "specs": {
+              "true": "成功",
+              "false": "失败"
+            }
+          }
+        },
+        {
+          "identifier": "msg",
+          "name": "描述",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 255
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "updateICCard",
+      "name": "新增-更新ic卡20201222刘祥加入时间解释",
+      "functionType": "u",
+      "desc": "新增、更新ic卡服务",
+      "callType": "sync",
+      "input": [
+        {
+          "identifier": "card",
+          "name": "卡信息",
+          "dataType": {
+            "type": "struct",
+            "specs": [
+              {
+                "identifier": "cardNo",
+                "name": "卡号",
+                "dataType": {
+                  "type": "string",
+                  "specs": {
+                    "length": 255
+                  }
+                }
+              },
+              {
+                "identifier": "startDate",
+                "name": "授权开始时间永久不传下同",
+                "dataType": {
+                  "type": "date",
+                  "specs": {}
+                }
+              },
+              {
+                "identifier": "endDate",
+                "name": "授权结束时间",
+                "dataType": {
+                  "type": "date",
+                  "specs": {}
+                }
+              },
+              {
+                "identifier": "status",
+                "name": "卡启用状态1启用0禁用",
+                "dataType": {
+                  "type": "int32",
+                  "specs": {
+                    "min": "0",
+                    "max": "1",
+                    "unit": "",
+                    "step": ""
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "output": [
+        {
+          "identifier": "result",
+          "name": "结果",
+          "dataType": {
+            "type": "bool",
+            "specs": {
+              "true": "成功",
+              "false": "失败"
+            }
+          }
+        },
+        {
+          "identifier": "msg",
+          "name": "结果描述",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 255
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "updatePassWord",
+      "name": "添加密码更新密码",
+      "functionType": "u",
+      "desc": "",
+      "callType": "sync",
+      "input": [
+        {
+          "identifier": "passWordInfo",
+          "name": "密码实体",
+          "dataType": {
+            "type": "struct",
+            "specs": [
+              {
+                "identifier": "personId",
+                "name": "用户id密码唯一标识",
+                "dataType": {
+                  "type": "string",
+                  "specs": {
+                    "length": 255
+                  }
+                }
+              },
+              {
+                "identifier": "password",
+                "name": "随机6位数字密码",
+                "dataType": {
+                  "type": "string",
+                  "specs": {
+                    "length": 15
+                  }
+                }
+              },
+              {
+                "identifier": "startDate",
+                "name": "开始时间",
+                "dataType": {
+                  "type": "date",
+                  "specs": {}
+                }
+              },
+              {
+                "identifier": "endDate",
+                "name": "结束时间",
+                "dataType": {
+                  "type": "date",
+                  "specs": {}
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "output": [
+        {
+          "identifier": "result",
+          "name": "结果",
+          "dataType": {
+            "type": "bool",
+            "specs": {
+              "true": "成功",
+              "false": "失败"
+            }
+          }
+        },
+        {
+          "identifier": "msg",
+          "name": "结果描述",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 255
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "updatePersonlService",
+      "name": "人员信息新增更新服务增加字段解释",
+      "functionType": "u",
+      "desc": "该服务用于新增和修改操作",
+      "callType": "sync",
+      "input": [
+        {
+          "identifier": "person",
+          "name": "人员信息",
+          "dataType": {
+            "type": "struct",
+            "specs": [
+              {
+                "identifier": "personId",
+                "name": "人员id",
+                "dataType": {
+                  "type": "string",
+                  "specs": {
+                    "length": 255
+                  }
+                }
+              },
+              {
+                "identifier": "idCardNo",
+                "name": "身份证号码非必填",
+                "dataType": {
+                  "type": "string",
+                  "specs": {
+                    "length": 255
+                  }
+                }
+              },
+              {
+                "identifier": "phone",
+                "name": "手机号码非必填",
+                "dataType": {
+                  "type": "string",
+                  "specs": {
+                    "length": 255
+                  }
+                }
+              },
+              {
+                "identifier": "startDate",
+                "name": "授权开始时间永久不传下同",
+                "dataType": {
+                  "type": "date",
+                  "specs": {}
+                }
+              },
+              {
+                "identifier": "endDate",
+                "name": "授权结束时间",
+                "dataType": {
+                  "type": "date",
+                  "specs": {}
+                }
+              },
+              {
+                "identifier": "faceUuid",
+                "name": "onenet存储人脸文件名",
+                "dataType": {
+                  "type": "string",
+                  "specs": {
+                    "length": 255
+                  }
+                }
+              },
+              {
+                "identifier": "enable",
+                "name": "是否启用0禁用1启用",
+                "dataType": {
+                  "type": "int32",
+                  "specs": {
+                    "min": "0",
+                    "max": "2",
+                    "unit": "",
+                    "step": ""
+                  }
+                }
+              },
+              {
+                "identifier": "personType",
+                "name": "人员类型",
+                "dataType": {
+                  "type": "int32",
+                  "specs": {
+                    "min": "0",
+                    "max": "20",
+                    "unit": "",
+                    "step": ""
+                  }
+                }
+              },
+              {
+                "identifier": "personName",
+                "name": "人员姓名非必填",
+                "dataType": {
+                  "type": "string",
+                  "specs": {
+                    "length": 255
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "output": [
+        {
+          "identifier": "result",
+          "name": "更新结果",
+          "dataType": {
+            "type": "bool",
+            "specs": {
+              "true": "成功",
+              "false": "失败"
+            }
+          }
+        },
+        {
+          "identifier": "msg",
+          "name": "结果描述",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 255
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "updateSim",
+      "name": "新增-更新sim卡",
+      "functionType": "u",
+      "desc": "",
+      "callType": "sync",
+      "input": [
+        {
+          "identifier": "simInfo",
+          "name": "sim卡实体",
+          "dataType": {
+            "type": "struct",
+            "specs": [
+              {
+                "identifier": "simCardNo",
+                "name": "超级sim卡号",
+                "dataType": {
+                  "type": "string",
+                  "specs": {
+                    "length": 255
+                  }
+                }
+              },
+              {
+                "identifier": "startDate",
+                "name": "授权开始时间永久不传",
+                "dataType": {
+                  "type": "date",
+                  "specs": {}
+                }
+              },
+              {
+                "identifier": "endDate",
+                "name": "授权结束时间永久不传",
+                "dataType": {
+                  "type": "date",
+                  "specs": {}
+                }
+              },
+              {
+                "identifier": "status",
+                "name": "卡启用状态1启用0禁用",
+                "dataType": {
+                  "type": "int32",
+                  "specs": {
+                    "min": "0",
+                    "max": "1",
+                    "unit": "",
+                    "step": ""
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "output": [
+        {
+          "identifier": "result",
+          "name": "结果",
+          "dataType": {
+            "type": "bool",
+            "specs": {
+              "true": "成功",
+              "false": "失败"
+            }
+          }
+        },
+        {
+          "identifier": "msg",
+          "name": "结果描述",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 255
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "videoId",
+      "name": "视频对讲流id下发",
+      "functionType": "u",
+      "desc": "",
+      "callType": "sync",
+      "input": [
+        {
+          "identifier": "streamId",
+          "name": "流id",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 256
+            }
+          }
+        },
+        {
+          "identifier": "phone",
+          "name": "电话号码",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 20
+            }
+          }
+        }
+      ],
+      "output": [
+        {
+          "identifier": "result",
+          "name": "结果",
+          "dataType": {
+            "type": "bool",
+            "specs": {
+              "true": "成功",
+              "false": "失败"
+            }
+          }
+        },
+        {
+          "identifier": "msg",
+          "name": "返回信息",
+          "dataType": {
+            "type": "string",
+            "specs": {
+              "length": 256
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
