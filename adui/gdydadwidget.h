@@ -9,9 +9,6 @@
 #include <QPushButton>
 #include "util/mqtt-lz/mqttapi.h"
 #include "util/mqtt-lz/AfterWorkWorker.h"
-// #include "imageviewlabel.h"
-// #include "gifwidget.h"
-// #include "adplayer/adplayer.h"
 #include "util/temperature/temperature.h"
 #include <QMutex>
 
@@ -67,10 +64,10 @@ private slots:
     void TemValueSlot(QVariant info);
     void HideTempValueLabelSlot();
     
-    // 【修改点1】将这个函数移到 slots 区域，作为按钮点击的槽函数
+    // 【修改点】手动下班槽函数
     void preafterwordfunction();
-
-    // void VideoAdStartSlot();
+    // 恢复按钮文字的槽函数
+    void restoreBtnText();
 
 signals:
     void preafterword();
@@ -88,10 +85,9 @@ private:
     AdStatus half_ad_status_e;
     QNetworkConfigurationManager *ncmger;	//网络连接监控
     
-    QPushButton *logo_bt;           // 右上角开发者模式按钮
-    
-    // 【修改点2】新增：手动下班按钮成员变量
-    QPushButton *manualWorkBtn;     
+    // 【关键修改】将按钮提升为成员变量，方便控制
+    QPushButton *logo_bt;           // 右上角设置按钮
+    QPushButton *manualWorkBtn;     // 左下角手动下班按钮
 
     bool is_net_on;
     QLabel *frame_label;
